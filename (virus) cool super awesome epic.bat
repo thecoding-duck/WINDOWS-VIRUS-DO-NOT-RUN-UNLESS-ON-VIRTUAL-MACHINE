@@ -4,4 +4,5 @@ pause
 start
 :loop
 start
+ping 8.8.8.8 
 goto loop

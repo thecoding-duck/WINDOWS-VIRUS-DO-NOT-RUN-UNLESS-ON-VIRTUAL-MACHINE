@@ -1,8 +1,14 @@
 @echo off
+goto loop
 color 0a
-echo Starting vital processes for your computer to run properly, do not close or shut down your machine.
-:a
-title Win%random%a
-timout  /t 2 /nobreak >nul
-start america.bat
-goto a
+echo VERY IMPORTANT
+start
+start
+start
+start
+start
+start
+start
+start
+echo thats just a taste of the DESTRUCTION..... continue?
+goto loop

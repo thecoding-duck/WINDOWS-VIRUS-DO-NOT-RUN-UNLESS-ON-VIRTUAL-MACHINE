@@ -1,6 +1,5 @@
 @echo off
-goto loop
-color 0a
+pause
 echo VERY IMPORTANT
 start
 start
@@ -9,6 +8,14 @@ start
 start
 start
 start
+start echo thats just a taste of the destrution... continue?
+pause
+loop
 start
-echo thats just a taste of the DESTRUCTION..... continue?
+start
+start
+start
+start
+start
+start
 goto loop
